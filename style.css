@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: black; /* fondo inicial */
+}
+
+canvas {
+  display: block;
+}
+
+/* 🎛️ Estilos del menú */
+#controls {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 10px 15px;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  z-index: 10;
+}
+
+#controls select,
+#controls input[type="color"] {
+  margin-left: 5px;
+  padding: 3px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
